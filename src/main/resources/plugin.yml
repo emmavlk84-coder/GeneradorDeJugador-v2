@@ -1,0 +1,28 @@
+# Precio y duraciÃ³n de cada activaciÃ³n
+precio: 100000
+horas: 24
+
+# MÃ¡ximo de generadores por jugador (0 = sin lÃ­mite). Los admins no tienen lÃ­mite.
+max-por-jugador: 5
+
+prefijo: "&8[&6Generador&8] &7"
+
+bot:
+  # El nombre real del bot (mÃ¡x 16 caracteres en total). Se le aÃ±aden 6 letras/nÃºmeros.
+  prefijo-nombre: "Gen_"
+  # Ticks (20 = 1 segundo) de espera tras crear el bot antes de congelarlo, etc.
+  retraso-ticks: 60
+
+# Comandos que ejecuta la consola para controlar el bot (FakePlayerPlugin).
+# Si tu versiÃ³n de FPP usa otra sintaxis, cÃ¡mbiala aquÃ­ sin recompilar.
+# Placeholders: {bot} {x} {y} {z} {world} {owner} {value}
+comandos:
+  spawn: "fpp spawn --name {bot} --location {x} {y} {z} {world}"
+  propietario: "fpp setowner {bot} {owner}"
+  congelar: "fpp freeze {bot} on"
+  quitar: "fpp despawn {bot}"
+  renombrar: "fpp rename {bot} {value}"
+  agachar-si: "fpp sneak {bot} on"
+  agachar-no: "fpp sneak {bot} off"
+  # Este lo ejecuta el JUGADOR (abre los ajustes del bot, donde se cambia la skin)
+  skin-jugador: "fpp settings {bot}"
